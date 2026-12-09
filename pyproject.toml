@@ -1,0 +1,22 @@
+[project]
+name = "tnl"
+version = "0.1.0"
+description = "tnl MCP servers for KVM/libvirt network labs"
+readme = "README.md"
+authors = [
+    { name = "ecyk", email = "enescanyerlikaya@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "libvirt-python>=12.10.0",
+    "mcp>=2.3.0",
+]
+
+[project.scripts]
+tnl-lab = "tnl.lab:main"
+tnl-linux = "tnl.linux:main"
+tnl = "tnl.main:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"

@@ -1,0 +1,22 @@
+Source: tnl
+Section: net
+Priority: optional
+Maintainer: ecyk <enescanyerlikaya@gmail.com>
+Build-Depends:
+ debhelper-compat (= 13),
+ dh-virtualenv,
+ python3,
+ python3-venv,
+ python3-dev,
+ libvirt-dev,
+ pkg-config,
+Standards-Version: 4.6.2
+
+Package: tnl
+Architecture: any
+Depends:
+ ${misc:Depends},
+ ${shlibs:Depends},
+ python3,
+ libvirt-daemon-system,
+Description: tnl MCP servers for KVM/libvirt network labs

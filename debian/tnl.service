@@ -1,0 +1,13 @@
+[Unit]
+Description=tnl MCP servers for KVM/libvirt network labs
+After=network.target libvirtd.service
+
+[Service]
+Type=exec
+ExecStart=/opt/venvs/tnl/bin/tnl
+DynamicUser=yes
+SupplementaryGroups=libvirt
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
